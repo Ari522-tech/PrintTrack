@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary & Accent Palette -->
+    <color name="brand_primary">#174B50</color>
+    <color name="brand_primary_dark">#0F3539</color>
+    <color name="brand_primary_light">#D8ECEA</color>
+    <color name="brand_secondary">#299A91</color>
+    <color name="brand_secondary_light">#E0F4F2</color>
+
+    <!-- Cool White Background & White Cards -->
+    <color name="surface_bg">#F4F7F7</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#DCE4E4</color>
+
+    <!-- Dark Charcoal Text -->
+    <color name="text_primary">#1E292B</color>
+    <color name="text_secondary">#435254</color>
+    <color name="text_muted">#637375</color>
+
+    <!-- Consistent Status Colors Across Requester & Operator Screens -->
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_fg">#B45309</color>
+
+    <color name="status_progress_bg">#DBEAFE</color>
+    <color name="status_progress_fg">#1D4ED8</color>
+
+    <color name="status_ready_bg">#DCFCE7</color>
+    <color name="status_ready_fg">#15803D</color>
+
+    <color name="status_cancelled_bg">#FEE2E2</color>
+    <color name="status_cancelled_fg">#B91C1C</color>
+
+    <color name="error_bg">#FEF2F2</color>
+    <color name="error_fg">#B91C1C</color>
+</resources>

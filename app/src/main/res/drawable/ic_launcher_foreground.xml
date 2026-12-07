@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle drop shadow behind printer -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M33,43 L77,43 C79.8,43 82,45.2 82,48 L82,63 C82,65.8 79.8,68 77,68 L72,68 L72,81 C72,82.7 70.7,84 69,84 L39,84 C37.3,84 36,82.7 36,81 L36,68 L33,68 C30.2,68 28,65.8 28,63 L28,48 C28,45.2 30.2,43 33,43 Z" />
+
+    <!-- Top input paper sheet -->
+    <path
+        android:fillColor="#E0F4F2"
+        android:pathData="M39,26 L69,26 C70.7,26 72,27.3 72,29 L72,41 L36,41 L36,29 C36,27.3 37.3,26 39,26 Z" />
+
+    <!-- Main printer body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,40 L76,40 C78.8,40 81,42.2 81,45 L81,61 C81,63.8 78.8,66 76,66 L32,66 C29.2,66 27,63.8 27,61 L27,45 C27,42.2 29.2,40 32,40 Z" />
+
+    <!-- Accent Teal status LED dot -->
+    <path
+        android:fillColor="#299A91"
+        android:pathData="M73,47 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+
+    <!-- Printer output slot -->
+    <path
+        android:fillColor="#174B50"
+        android:pathData="M34.5,56 L73.5,56 C74.3,56 75,56.7 75,57.5 C75,58.3 74.3,59 73.5,59 L34.5,59 C33.7,59 33,58.3 33,57.5 C33,56.7 33.7,56 34.5,56 Z" />
+
+    <!-- Printed page emerging from slot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,57.5 L72,57.5 L72,79 C72,80.7 70.7,82 69,82 L39,82 C37.3,82 36,80.7 36,79 Z" />
+
+    <!-- Printed document lines -->
+    <path
+        android:fillColor="#174B50"
+        android:pathData="M42,64 L62,64 C62.8,64 63.5,64.7 63.5,65.5 C63.5,66.3 62.8,67 62,67 L42,67 C41.2,67 40.5,66.3 40.5,65.5 C40.5,64.7 41.2,64 42,64 Z" />
+    <path
+        android:fillColor="#299A91"
+        android:pathData="M42,71 L56,71 C56.8,71 57.5,71.7 57.5,72.5 C57.5,73.3 56.8,74 56,74 L42,74 C41.2,74 40.5,73.3 40.5,72.5 C40.5,71.7 41.2,71 42,71 Z" />
+
+    <!-- Ready status checkmark badge -->
+    <path
+        android:fillColor="#299A91"
+        android:pathData="M71,74 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M66.8,74.2 L69.8,77.2 L75.5,71.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+</vector>

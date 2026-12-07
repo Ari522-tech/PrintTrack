@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PrintTrack</string>
+    <string name="app_tagline">Campus Print Centre Job Tracker</string>
+
+    <string name="login_title">Sign In to PrintTrack</string>
+    <string name="login_subtitle">Enter your staff requester or print operator credentials</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="login_copyright">© 2026 PrintTrack • Campus Print Centre</string>
+
+    <string name="dashboard_logout">Logout</string>
+    <string name="dashboard_refresh">Refresh</string>
+
+    <string name="action_submit_job">Submit Print Request</string>
+    <string name="action_submit_job_desc">Upload a PDF and configure pages, copies, and print mode</string>
+    <string name="action_my_jobs">My Print Jobs &amp; Status</string>
+    <string name="action_my_jobs_desc">Track pending, in-progress, and ready jobs or edit pending ones</string>
+    <string name="action_active_queue">Active Print Queue</string>
+    <string name="action_active_queue_desc">View requester jobs, open PDFs, and advance job status</string>
+    <string name="action_cancelled_history">Cancelled Jobs History</string>
+    <string name="action_cancelled_history_desc">Review soft-deleted jobs and preserved PDF records</string>
+    <string name="action_register_staff">Register Staff Requester</string>
+    <string name="action_register_staff_desc">Create a staff account with a one-time setup code (staff sets own password)</string>
+
+    <string name="form_title_submit">Submit Print Request</string>
+    <string name="form_title_edit">Edit Pending Print Request</string>
+    <string name="hint_document_title">Document Title</string>
+    <string name="hint_page_count">Page Count</string>
+    <string name="hint_copies">Number of Copies</string>
+    <string name="label_print_mode">Print Mode</string>
+    <string name="mode_black_and_white">Black &amp; White</string>
+    <string name="mode_color">Color</string>
+    <string name="btn_select_pdf">Select PDF Document</string>
+    <string name="btn_replace_pdf">Replace PDF Document (Optional)</string>
+    <string name="btn_preview_pdf">Preview Document</string>
+    <string name="btn_submit_request">Submit Request</string>
+    <string name="btn_save_changes">Save Changes</string>
+
+    <string name="status_title">Job Details &amp; Status</string>
+    <string name="btn_open_pdf">Open Uploaded PDF</string>
+    <string name="btn_edit_job">Edit Pending Job</string>
+    <string name="btn_cancel_job">Cancel Job</string>
+    <string name="btn_mark_in_progress">Start Printing (Mark In Progress)</string>
+    <string name="btn_mark_ready">Mark Ready for Pickup</string>
+
+    <string name="register_title">Register Staff Requester</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register_account">Generate Staff Account &amp; Setup Code</string>
+
+    <string name="activate_title">Set Your Password</string>
+    <string name="hint_new_password">Choose Your Password</string>
+    <string name="btn_activate_account">Save Password &amp; Continue</string>
+
+    <string name="pdf_viewer_title">Uploaded PDF</string>
+    <string name="btn_prev_page">Previous</string>
+    <string name="btn_next_page">Next</string>
+    <string name="btn_open_external">Open Externally</string>
+</resources>
